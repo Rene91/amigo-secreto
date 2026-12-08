@@ -1,0 +1,16 @@
+# Datos privados y archivos generados en ejecución
+data/*
+!data/.htaccess
+public/uploads/*
+!public/uploads/.htaccess
+*.db-journal
+*.db-shm
+*.db-wal
+*.log
+.env
+.env.*
+
+# Archivos locales de herramientas
+.idea/
+.vscode/
+node_modules/
